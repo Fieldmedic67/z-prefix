@@ -1,0 +1,15 @@
+anyone can view the list of items, or can click on an item to visit that specific url.
+
+users can create an account and login with their username and password
+
+## in the api run the following cmds
+
+`npx knex migrate:latest`
+
+`npx knex seed:run`
+
+`npm run dev`
+
+## in a new terminal cd into the ui
+
+`npm run dev`

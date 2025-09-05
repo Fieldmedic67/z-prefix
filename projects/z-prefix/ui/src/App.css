@@ -1,0 +1,21 @@
+.Inventory {
+  max-width: 900px;
+  margin: 40px auto;  
+  padding: 0 16px;
+  left: 900px;
+}
+
+.Inventory table {
+  border-collapse: collapse;  
+}
+
+.Inventory th,
+.Inventory td {
+  padding: 12px 24px;          
+  border: 1px solid #e5e7eb;  
+}
+
+.Inventory tbody tr:hover {
+  background: #681b4c;
+}
+
