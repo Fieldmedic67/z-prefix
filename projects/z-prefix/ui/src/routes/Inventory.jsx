@@ -28,9 +28,7 @@ export default function Inventory() {
                 <td>{items.managerId}</td>
                 <td
                   onClick={() =>
-                    navigate(
-                      `/inventory/items/${encodeURIComponent(items.item_name)}`
-                    )
+                    navigate(`/inventory/items/${items.item_name}`)
                   }
                   style={{ cursor: "pointer", textDecoration: "underline" }}
                 >
